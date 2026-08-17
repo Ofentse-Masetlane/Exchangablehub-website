@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ExchangeHub - Buy & Sell Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+    <div class="logo">
+        <h2>ExchangeHub</h2>
+    </div>
+
+    <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <h1>South Africa's Trusted Marketplace</h1>
+    <p>Buy, Sell and Exchange Products Directly with Verified Users.</p>
+
+    <div class="search-box">
+       <input 
+            type="text" 
+            id="searchInput"
+            placeholder="Search for products..."
+        >
+
+<button onclick="searchProducts()">Search</button>
+    </div>
+</div>
+
+</header>
+
+<section class="categories">
+
+<h2>Browse Categories</h2>
+<br>
+
+    <div class="category-list">
+        <div class="category">📱 Electronics</div>
+        <div class="category">🚗 Vehicles</div>
+        <div class="category">🏠 Property</div>
+        <div class="category">🎮 Gaming</div>
+        <div class="category">👕 Fashion</div>
+        <div class="category">📚 Books</div>
+    </div>
+
+</section>
+
+<section class="products">
+
+        <h2>Featured Listings</h2>
+
+    <div class="product-container">
+
+    <div class="product-card">
+
+        <div class="product-info">
+            
+            <h3>Dell Inspiron Laptop</h3>
+            <p class="price">R4,500</p>
+
+            <p>
+                Intel Core i5, 8GB RAM, 256GB SSD.
+                Excellent condition.
+            </p>
+
+            <p class="seller">
+                Seller: John M.
+            </p>
+
+            <p>
+                Location: Johannesburg
+            </p>
+
+            <div class="rating">
+                ★★★★☆
+            </div>
+
+            <div class="buttons">
+                <button class="btn details">View Details</button>
+                <button class="btn contact">Contact Seller</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-card">
+        
+
+        <div class="product-info">
+            <h3>Samsung Galaxy S22</h3>
+            <p class="price">R3,000</p>
+
+            <p>
+                128GB storage, unlocked, includes charger.
+            </p>
+
+            <p class="seller">
+                Seller: Sarah K.
+            </p>
+
+            <p>
+                Location: Pretoria
+            </p>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="buttons">
+                <button class="btn details">View Details</button>
+                <button class="btn contact">Contact Seller</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="product-card">
+        
+
+        <div class="product-info">
+            <h3>Gaming Chair</h3>
+            <p class="price">R1,800</p>
+
+            <p>
+                Adjustable height, ergonomic design.
+            </p>
+
+            <p class="seller">
+                Seller: Mike P.
+            </p>
+
+            <p>
+                Location: Durban
+            </p>
+
+            <div class="rating">
+                ★★★★☆
+            </div>
+
+            <div class="buttons">
+                <button class="btn details">View Details</button>
+                <button class="btn contact">Contact Seller</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>Why Choose ExchangeHub?</h2>
+<br>
+
+<p>
+ExchangeHub is a peer-to-peer marketplace that allows users
+to buy, sell, and exchange products safely. Our platform
+connects thousands of buyers and sellers across South Africa,
+making online trading simple, secure, and affordable.
+</p>
+
+</section>
+<script>
+function searchProducts() {
+
+let input = document.getElementById("searchInput");
+let filter = input.value.toUpperCase();
+
+let cards = document.getElementsByClassName("product-card");
+
+for(let i = 0; i < cards.length; i++){
+
+let title =
+cards[i].getElementsByTagName("h3")[0];
+
+if(title.innerHTML.toUpperCase().indexOf(filter) > -1){
+cards[i].style.display = "";
+}
+else{
+cards[i].style.display = "none";
+}
+
+}
+
+}
+</script>
+<footer>
+    <p>© 2026 ExchangeHub | Buy • Sell • Exchange</p>
+    <p>Email: support@exchangehub.co.za | Phone: +27 11 123 4567</p>
+</footer>
+
+</body>
+</html>
+?>
